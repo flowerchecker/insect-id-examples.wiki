@@ -1,5 +1,5 @@
 # Insect.id API v1 Documentation
-⚠️ This service is in beta version and can undergo changes that might not be compatible with the current version.
+*⚠️ This service is in beta version and can undergo changes that might not be compatible with the current version.*
 
 [Insect.id](https://mlapi.ai/insect-id/) offers an insect identification service based on machine learning. Once you [obtain the API key](https://admin.mlapi.ai/signup), you can try our example code to speed up the development of your implementation.
 
