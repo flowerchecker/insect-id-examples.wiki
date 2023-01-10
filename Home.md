@@ -1,0 +1,42 @@
+# Insect.id API v1 Documentation
+⚠️ This service is in beta version and can undergo changes that might not be compatible with the current version.
+
+[Insect.id](https://mlapi.ai/insect-id/) offers an insect identification service based on machine learning. Once you [obtain the API key](https://admin.mlapi.ai/signup), you can try our example code to speed up the development of your implementation.
+
+## API description
+Insect.id provides JSON REST API. 
+Basic usage of the API is through POST and GET requests with Content-Type `application/json`. 
+The POST requests usually contain your data in the following format:
+```
+{
+    "str_param": "value",
+    "int_param": 123,
+    ...
+}
+```
+In this format, images are decoded as [Base64 encoded](https://en.wikipedia.org/wiki/Base64) strings.
+
+As an alternative, you can send your data with Content-Type `multipart/form-data. In that case, images are sent as files and your parameters as JSON strings in the field `data`.
+
+## Authentication
+For authentication you need a personal `api_key` ([request one here](https://admin.mlapi.ai/signup)).
+
+The easiest way how to authenticate is to include `Api-Key` header with your `api_key`. 
+For more authentication methods see [Authentication](https://github.com/flowerchecker/Plant-id-API/wiki/Authentication).
+
+## API endpoints
+* [**Insect identification**]() 
+
+* [**Data retrieval and editing**]() 
+
+## API features
+
+
+## API response example
+The result is in JSON format. See an example [here]()
+
+## Usage examples
+You can see an example of request in [Python]()
+
+## Online support
+If you need help, contact us at [support@mlapi.ai](mailto:support@mlapi.ai).
