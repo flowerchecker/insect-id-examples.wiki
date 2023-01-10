@@ -25,18 +25,18 @@ The easiest way how to authenticate is to include `Api-Key` header with your `ap
 For more authentication methods see [Authentication](https://github.com/flowerchecker/Plant-id-API/wiki/Authentication).
 
 ## API endpoints
-* [**Insect identification**]() 
+* [**Insect identification 🐞**]()
 
-* [**Data retrieval and editing**]() 
+* [**Response retrieval and deletion 🔁**]() 
 
 ## API features
 
 
 ## API response example
-The result is in JSON format. See an example [here]()
+The result is in JSON format. See an example [here]().
 
 ## Usage examples
-You can see an example of request in [Python]()
+You can see an example of request in [Python]().
 
 ## Online support
 If you need help, contact us at [support@mlapi.ai](mailto:support@mlapi.ai).
