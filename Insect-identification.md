@@ -16,6 +16,6 @@ Required parameters:
 Optional parameters:
 - `xy` - description
 
-## Response example
+# Response example
 See the **[JSON response example]().**
 
