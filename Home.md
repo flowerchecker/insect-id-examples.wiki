@@ -5,7 +5,7 @@
 
 ## API description
 Insect.id provides JSON REST API. 
-Basic usage of the API is through POST and GET requests with Content-Type `application/json`. 
+Basic usage of the API is through POST, GET and DELETE requests with Content-Type `application/json`. 
 The POST requests usually contain your data in the following format:
 ```
 {
