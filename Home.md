@@ -25,9 +25,9 @@ The easiest way how to authenticate is to include `Api-Key` header with your `ap
 For more authentication methods see [Authentication](https://github.com/flowerchecker/Plant-id-API/wiki/Authentication).
 
 ## API endpoints
-* [**Insect identification 🐞**]()
+* [**Insect identification 🐞**](https://github.com/flowerchecker/Insect-id-API/wiki/Insect-identification)
 
-* [**Response retrieval and deletion 🔁**]() 
+* [**Response retrieval and deletion 🔁**](https://github.com/flowerchecker/Insect-id-API/wiki/Response-retrieval-and-deletion) 
 
 ## API features
 
