@@ -16,7 +16,7 @@ The POST requests usually contain your data in the following format:
 ```
 In this format, images are decoded as [Base64 encoded](https://en.wikipedia.org/wiki/Base64) strings.
 
-As an alternative, you can send your data with Content-Type `multipart/form-data. In that case, images are sent as files and your parameters as JSON strings in the field `data`.
+As an alternative, you can send your data with Content-Type `multipart/form-data`. In that case, images are sent as files and your parameters as JSON strings in the field `data`.
 
 ## Authentication
 For authentication you need a personal `api_key` ([request one here](https://admin.mlapi.ai/signup)).
