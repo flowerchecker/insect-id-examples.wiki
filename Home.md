@@ -29,9 +29,6 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 
 * [**Response retrieval and deleting 🔁**](https://github.com/flowerchecker/Insect-id-API/wiki/Response-retrieval-and-deleting) 
 
-## API features
-
-
 ## API response example
 The result is in JSON format. See an example [here]().
 
