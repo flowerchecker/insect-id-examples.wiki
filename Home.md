@@ -27,7 +27,7 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 ## API endpoints
 * [**Insect identification 🐞**](https://github.com/flowerchecker/Insect-id-API/wiki/Insect-identification)
 
-* [**Response retrieval and deleting 🔁**](https://github.com/flowerchecker/Insect-id-API/wiki/Response-retrieval-and-deletion) 
+* [**Response retrieval and deleting 🔁**](https://github.com/flowerchecker/Insect-id-API/wiki/Response-retrieval-and-deleting) 
 
 ## API features
 
