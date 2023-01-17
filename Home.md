@@ -30,7 +30,7 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 * [**Response retrieval and deleting 🔁**](https://github.com/flowerchecker/Insect-id-API/wiki/Response-retrieval-and-deleting) 
 
 ## API response example
-The result is in JSON format. See an example [here]().
+The result is in JSON format. See an example [here](https://github.com/flowerchecker/Insect-id-API/blob/main/response_create_identification.json).
 
 ## Usage examples
 You can see an example of request in [Python]().
