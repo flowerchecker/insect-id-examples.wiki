@@ -46,4 +46,4 @@ The result in the JSON format representing the identification object with the fo
 - `created` - datetime
 - `completed` - datetime
 
-See the **[JSON response example]().**
+See the **[JSON response example](https://github.com/flowerchecker/Insect-id-API/blob/main/response_create_identification.json).**
