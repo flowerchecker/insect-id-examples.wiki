@@ -27,7 +27,9 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 ## API endpoints
 * [**Insect identification 🐞**](https://github.com/flowerchecker/Insect-id-API/wiki/Insect-identification)
 
-* [**Response retrieval and deleting 🔁**](https://github.com/flowerchecker/Insect-id-API/wiki/Response-retrieval-and-deleting) 
+* [**Retrieve identification 🔁**](https://github.com/flowerchecker/Insect-id-API/wiki/Retrieve-identification) 
+
+* [**Delete identification 🗑️**](https://github.com/flowerchecker/Insect-id-API/wiki/Delete-identification)
 
 ## API response example
 The result is in JSON format. See an example [here](https://github.com/flowerchecker/Insect-id-API/blob/main/response_create_identification.json).
