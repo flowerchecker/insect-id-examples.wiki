@@ -30,7 +30,7 @@ Optional GET parameters:
   - inaturalist_id
   - rank
 - `language` - languages codes (ISO 639-1) separated by a comma (e.g., "en,de") used for language-dependent details (default "en")
-- `wait_for_result` - ... async
+- `async` - make asynchronous call
 
 # Response example
 
