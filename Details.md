@@ -1,0 +1,6 @@
+- `common_names`
+- `rank`
+- `taxonomy`
+- `url`
+- `inaturalist_id`
+- `gbif_id`
