@@ -57,7 +57,7 @@ Output example:
 ```JSON
 "url": "https://en.wikipedia.org/wiki/Lucanus_cervus"
 ```
-## Inaturalist species id
+## iNaturalist species id
 `"details": ["inaturalist_id"]`
 
 The response contains a string with the id number from [iNaturalist](https://www.inaturalist.org/). 
