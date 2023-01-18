@@ -10,6 +10,15 @@ Endpoint:
 Request method:
 - POST
 
+Required parameters:
+- **`images`** - **a list** of one or more images of the insect you want to identify (images should be encoded as strings in Base64)
+
+Optional POST parameters:
+- `latitude` - geographic coordinate (float) - increases the identification accuracy
+- `longitude` - geographic coordinate (float) - increases the identification accuracy
+- `similar_images` - boolean - request similar images of the suggested taxons
+- `custom_id` - unique identifier you can set for your purpose (int) - can be used for handling network connection errors
+
 Optional GET parameters:
 - `details` - strings separated by comma (e.g., "common_names,gbif_id"),
   that determines which information about the suggested taxons will be included
@@ -21,6 +30,7 @@ Optional GET parameters:
   - inaturalist_id
   - rank
 - `language` - languages codes (ISO 639-1) separated by a comma (e.g., "en,de") used for language-dependent details (default "en")
+- `async` - make an asynchronous call
 
 # Response example
 
