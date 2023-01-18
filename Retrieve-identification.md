@@ -3,8 +3,9 @@
 You can retrieve the identification results later with the use of identification `access_token` or `custom_id`.
 
 # Request
-Endpoint:
+Use one of the following endpoints:
 - ```https://insect.mlapi.ai/api/v1/identification/<access_token>```
+- ```https://insect.mlapi.ai/api/v1/identification/<custom_id>```
 
 Request method:
 - GET
