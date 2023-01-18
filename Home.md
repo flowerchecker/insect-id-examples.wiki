@@ -35,7 +35,7 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 The result is in JSON format. See an example [here](https://github.com/flowerchecker/Insect-id-API/blob/main/response_create_identification.json).
 
 ## Usage examples
-You can see an example of request in [Python]().
+You can see an example of request in [Python](https://github.com/flowerchecker/Insect-id-API/tree/main/python).
 
 ## Online support
 If you need help, contact us at [support@mlapi.ai](mailto:support@mlapi.ai).
