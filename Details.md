@@ -20,7 +20,7 @@ The response contains a list of strings with common names of the insects.
 
 Output example:
 ```JSON
-"common_names": ["European stag beetle", "greater stag beetle"],
+"common_names": ["European stag beetle", "greater stag beetle"]
 ```
 
 ## Rank
@@ -30,7 +30,7 @@ The response contains a string with the taxonomic rank of the suggested class.
 
 Output example:
 ```JSON
-"rank": "rank": "species",
+"rank": "rank": "species"
 ```
 
 ## Taxonomy
@@ -46,7 +46,7 @@ Output example:
       "order": "Coleoptera",
       "family": "Lucanidae",
       "genus": "Lucanus"
-},
+}
 ```
 ## Url
 `"details": ["url"]`
@@ -64,7 +64,7 @@ The response contains a string with the id number from [iNaturalist](https://www
 
 Output example:
 ```JSON
-"inaturalist_id": "61749",
+"inaturalist_id": "61749"
 ```
 ## GBIF species id
 `"details": ["gbif_id"]`
@@ -73,5 +73,5 @@ The response contains a string with the id number from [GBIF](https://www.gbif.o
 
 Output example:
 ```JSON
-"gbif_id": "5743122",
+"gbif_id": "5743122"
 ```
