@@ -11,7 +11,7 @@ Request method:
 - POST
 
 Required parameters:
-- **`images`** - **a list** of one or more images of the plant you want to identify (images should be encoded as strings in Base64)
+- **`images`** - **a list** of one or more images of the insect you want to identify (images should be encoded as strings in Base64)
 
 Optional POST parameters:
 - `latitude` - geographic coordinate (float) - increases the identification accuracy
