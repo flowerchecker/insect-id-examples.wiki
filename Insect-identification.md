@@ -20,9 +20,9 @@ Optional POST parameters:
 - `custom_id` - unique identifier you can set for your purpose (int) - can be used for handling network connection errors
 
 Optional GET parameters:
-- `plant_details` - strings separated by comma (e.g., "common_names,gbif_id"),
+- `details` - strings separated by comma (e.g., "common_names,gbif_id"),
   that determines which information about the suggested taxons will be included
-  in the response, see the list of available plant details:
+  in the response, see the list of available details:
   - common_names
   - taxonomy
   - url
