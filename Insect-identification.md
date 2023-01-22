@@ -22,7 +22,7 @@ Optional POST parameters:
 Optional GET parameters:
 - `details` - strings separated by a comma (e.g., "common_names,gbif_id"),
   that determine which information about the suggested taxons will be included
-  in the response. See the list of available details in [`details documentation`](https://github.com/flowerchecker/Insect-id-API/wiki/Details).
+  in the response. See the list of available details in [`details` documentation](https://github.com/flowerchecker/Insect-id-API/wiki/Details).
 - `language` - languages codes (ISO 639-1) separated by a comma (e.g., "en,de") used for language-dependent details (default "en")
 - `async` - make an asynchronous call
 
