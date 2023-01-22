@@ -1,5 +1,5 @@
 There is a list of additional information about insects you can get in response of the [`/identification`](https://github.com/flowerchecker/Insect-id-API/wiki/Insect-identification) or [`/identification/<access_token>`](https://github.com/flowerchecker/Insect-id-API/wiki/Retrieve-identification) request.
-To get specific information, include strings listed below in the list of `details` parameters.
+To get specific information, include strings listed below in the list of `details` parameter.
 
 So if you want to get, for example, *common names*, *rank* and *URL* of the suggested plant diseases, this should be in your request: `"details": ["common_names", "url", "rank"]`.
 
