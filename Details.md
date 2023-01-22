@@ -51,7 +51,7 @@ Output example:
 ## Url
 `"details": ["url"]`
 
-The response contains a string with the link to the page with the plant profile (usually Wikipedia or Google).
+The response contains a string with the link to the page with the insect profile (usually Wikipedia or Google).
 
 Output example:
 ```JSON
