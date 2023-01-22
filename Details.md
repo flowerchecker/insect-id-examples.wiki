@@ -30,7 +30,7 @@ The response contains a string with the taxonomic rank of the suggested class.
 
 Output example:
 ```JSON
-"rank": "rank": "species"
+"rank": "species"
 ```
 
 ## Taxonomy
