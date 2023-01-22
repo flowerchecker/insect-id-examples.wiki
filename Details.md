@@ -10,8 +10,8 @@ All provided details will be in English. If you are interested in another specif
 * [rank](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#rank)
 * [taxonomy](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#taxonomy)
 * [URL](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#url) 
-* [inaturalist_id](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#inaturalist-species-id) 
-* [gbif_id](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#gbif-species-id) 
+* [iNaturalist species ID](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#inaturalist-species-id) 
+* [GBIF species id](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#gbif-species-id) 
 
 ## Common names
 `"details": ["common_names"]`
@@ -57,7 +57,7 @@ Output example:
 ```JSON
 "url": "https://en.wikipedia.org/wiki/Lucanus_cervus"
 ```
-## iNaturalist species id
+## iNaturalist species ID
 `"details": ["inaturalist_id"]`
 
 The response contains a string with the id number from [iNaturalist](https://www.inaturalist.org/). 
@@ -66,7 +66,7 @@ Output example:
 ```JSON
 "inaturalist_id": "61749"
 ```
-## GBIF species id
+## GBIF species ID
 `"details": ["gbif_id"]`
 
 The response contains a string with the id number from [GBIF](https://www.gbif.org/). 
