@@ -11,7 +11,7 @@ All provided details will be in English. If you are interested in another specif
 * [taxonomy](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#taxonomy)
 * [URL](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#url) 
 * [iNaturalist species ID](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#inaturalist-species-id) 
-* [GBIF species id](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#gbif-species-id) 
+* [GBIF species ID](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#gbif-species-id) 
 
 ## Common names
 `"details": ["common_names"]`
