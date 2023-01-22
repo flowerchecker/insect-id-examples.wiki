@@ -9,7 +9,7 @@ All provided details will be in English. If you are interested in another specif
 * [common names](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#common-names)
 * [rank](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#rank)
 * [taxonomy](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#taxonomy)
-* [URL](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#curl) 
+* [URL](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#url) 
 * [inaturalist_id](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#inaturalist-species-id) 
 * [gbif_id](https://github.com/flowerchecker/Insect-id-API/wiki/Details/#gbif-species-id) 
 
