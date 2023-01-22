@@ -33,7 +33,7 @@ The result in the JSON format represents the identification object with the foll
 - `model_version` - a version of the model used for the identification
 - `custom_id` - a unique identifier you can set for your purpose
 - `input`- a part of the response which sums up which imputes where sent in the request (including image and some of the optional parameters)
-- `result` - a part of the response where the species suggestions and additional information are included, this part consists of: 
+- `result` - a part of the response where the species suggestions and additional information are included, this part at the moment contains only `classification` (a part of the response where classification of the species is listed) in which a list of `suggestions` is submerged, each `suggestion` consists of: 
   - `id` - the id of the suggested taxon, which doesn't change over time
   - `name` - the name of the insect in our database (this name can change over time)
   - `probability` - certainty level that suggested the insect is the one from the photo
