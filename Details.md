@@ -60,18 +60,18 @@ Output example:
 ## iNaturalist species ID
 `...?details=inaturalist_id`
 
-The response contains a string with the id number from [iNaturalist](https://www.inaturalist.org/). 
+The response contains a number with id from [iNaturalist](https://www.inaturalist.org/). 
 
 Output example:
 ```JSON
-"inaturalist_id": "61749"
+"inaturalist_id": 61749
 ```
 ## GBIF species ID
 `...?details=gbif_id`
 
-The response contains a string with the id number from [GBIF](https://www.gbif.org/). 
+The response contains a a number with id from  [GBIF](https://www.gbif.org/). 
 
 Output example:
 ```JSON
-"gbif_id": "5743122"
+"gbif_id": 5743122
 ```
